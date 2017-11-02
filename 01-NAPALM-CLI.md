@@ -142,7 +142,7 @@ mab@mab-infra:~$ napalm --user mab --password mab123 --vendor junos vmx1 call ge
 mab@mab-infra:~$ 
 ```
 
-### sget_bgp_neigbors:
+### get_bgp_neigbors:
 ```
 mab@mab-infra:~$ napalm --user admin --password admin123 --vendor eos arista1 call get_bgp_neighbors
 {
